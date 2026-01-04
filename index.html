@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Cyber Blog</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="cyber">
+
+<header>
+  <h1 class="anim">⚡ Cyber Blog</h1>
+  <p class="tag anim">Neo Digital Journal</p>
+
+  <button class="mode-btn" onclick="toggleMode()">Switch Theme</button>
+</header>
+
+<div class="container">
+
+<button class="add-btn anim" onclick="showForm()">+ Create New Entry</button>
+
+<div id="formBox" class="anim">
+  <h3>New Cyber Post</h3>
+  <input id="title" placeholder="Enter Post Title">
+  <textarea id="content" rows="6" placeholder="Write your message to the network..."></textarea><br><br>
+  <button class="save anim" onclick="saveBlog()">Upload</button>
+  <button class="cancel anim" onclick="hideForm()">Abort</button>
+</div>
+
+<h2 class="glow anim">Cyber Feed</h2>
+<div id="posts"></div>
+
+</div>
+
+<div class="footer anim">
+  CYBER SYSTEM ONLINE
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

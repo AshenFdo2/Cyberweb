@@ -1,0 +1,165 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@400;600&display=swap');
+
+body{
+  margin:0;
+  transition:0.5s;
+}
+
+/* CYBER THEME */
+body.cyber{
+  background:#02050a;
+  color:#00ffc6;
+  font-family:'Rajdhani', sans-serif;
+}
+
+body.light{
+  background:white;
+  color:#222;
+}
+
+/* HEADER */
+header{
+  text-align:center;
+  padding:30px 10px;
+  border-bottom:1px solid #00ffc6;
+}
+
+body.light header{
+  border-color:#ccc;
+}
+
+h1{
+  font-family:'Orbitron', sans-serif;
+  letter-spacing:2px;
+  margin:0;
+}
+
+.tag{
+  letter-spacing:3px;
+}
+
+.container{
+  width:90%;
+  max-width:900px;
+  margin:20px auto;
+}
+
+/* BLOG BOX */
+.blog{
+  border-radius:12px;
+  padding:15px;
+  margin-bottom:12px;
+  transition:0.4s;
+}
+
+body.cyber .blog{
+  background:rgba(0,20,30,.6);
+  border:1px solid #00ffc6;
+  box-shadow:0 0 15px rgba(0,255,198,.2);
+}
+
+body.light .blog{
+  background:#f7f7f7;
+  border:1px solid #ccc;
+}
+
+/* BUTTONS */
+.add-btn,.save,.cancel,.mode-btn{
+  cursor:pointer;
+  padding:10px 18px;
+  border-radius:8px;
+  border:none;
+  font-family:'Orbitron';
+  transition:0.3s;
+}
+
+.mode-btn{
+  margin-top:10px;
+}
+
+body.cyber .add-btn,
+body.cyber .save,
+body.cyber .mode-btn{
+  background:#00ffc6;
+  color:#001015;
+}
+
+body.cyber .cancel{
+  background:#ff0055;
+  color:white;
+}
+
+body.light .add-btn,
+body.light .save,
+body.light .mode-btn{
+  background:black;
+  color:white;
+}
+
+body.light .cancel{
+  background:red;
+  color:white;
+}
+
+.add-btn:hover,.save:hover,.cancel:hover,.mode-btn:hover{
+  transform:scale(1.05);
+}
+
+/* FORM */
+#formBox{
+  display:none;
+  border-radius:12px;
+  margin-top:12px;
+  padding:15px;
+}
+
+body.cyber #formBox{
+  background:rgba(0,20,30,.6);
+  border:1px solid #00ffc6;
+}
+
+body.light #formBox{
+  background:#f0f0f0;
+  border:1px solid #ccc;
+}
+
+input,textarea{
+  width:100%;
+  padding:10px;
+  margin-top:8px;
+  border-radius:6px;
+  border:1px solid #00ffc6;
+  background:black;
+  color:#00ffc6;
+}
+
+body.light input,body.light textarea{
+  border-color:#ccc;
+  background:white;
+  color:black;
+}
+
+/* ANIMATIONS */
+.anim{
+  animation:fade 1s ease;
+}
+
+@keyframes fade{
+  from{opacity:0; transform:translateY(10px);}
+  to{opacity:1; transform:none;}
+}
+
+.blog:hover{
+  transform:translateY(-3px);
+}
+
+/* FOOTER */
+.footer{
+  text-align:center;
+  padding:20px;
+  margin-top:30px;
+}
+
+.glow{
+  text-shadow:0 0 15px rgba(0,255,198,.8);
+}
